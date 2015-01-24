@@ -13,6 +13,7 @@ Form:
 Story:
 
 **DAVE**
+* Organize CSS file
 * Font size
 * Icon and button
 * Date and timestamp
