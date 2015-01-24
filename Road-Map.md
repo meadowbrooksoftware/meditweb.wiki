@@ -13,25 +13,25 @@ Form:
 Story:
 
 **DAVE**
-Icon and button
-Date and timestamp
-Return to list =     <
-CHAR COUNT
-CONFIRM DIALOG JQUERY GROWL
-BETTER ERROR MSG
-500 
-DATE AND STAMP
-Thumbs up and down - glow halo (wireframe)
-Get Luke a full medit type list
+* Icon and button
+* Date and timestamp
+* Return to list =     <
+* CHAR COUNT
+* CONFIRM DIALOG JQUERY GROWL
+* BETTER ERROR MSG
+* 500 
+* DATE AND STAMP
+* Thumbs up and down - glow halo (wireframe)
+* Get Luke a full medit type list
 
 **LUKE**
-Login/Username?
-AUTO EXPAND TEXT
-Join the community OR post as guest
-Sign Up: get a sticker?
-LINE BREAKS
-Clear button
-Medit type = text input field
-Type ahead for Medit Type field 
+* Login/Username?
+* AUTO EXPAND TEXT
+* Join the community OR post as guest
+* Sign Up: get a sticker?
+* LINE BREAKS
+* Clear button
+* Medit type = text input field
+* Type ahead for Medit Type field 
 
 Dynamo:
